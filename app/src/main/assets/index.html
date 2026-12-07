@@ -70,7 +70,7 @@ var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
     return to.concat(ar || Array.prototype.slice.call(from));
 };
 var $ = function (id) { return document.getElementById(id); }, DAY = 86400000, H = 3600000, KEY = 'rebody.v1';
-var fresh = function () { return ({ started: false, start: Date.now(), first: Date.now(), cigs: 20, pack: 200, packsize: 20, years: 0, xp: 0, unlocked: [], journal: [], daily: [], slips: [], previousAvoided: 0, previousMoney: 0, transfers: [], goal: { name: '', cost: 0 }, games: 0, sos: 0 }); };
+var fresh = function () { return ({ started: false, start: Date.now(), first: Date.now(), cigs: 20, pack: 200, packsize: 20, years: 0, xp: 0, unlocked: [], journal: [], daily: [], slips: [], previousAvoided: 0, previousMoney: 0, transfers: [], pendingTransfer: 0, goal: { name: '', cost: 0 }, games: 0, sos: 0 }); };
 var s = fresh();
 try {
     var old = JSON.parse(localStorage.getItem(KEY));
@@ -109,20 +109,24 @@ function updateSavings() {
     $('savedMoney').textContent=fmt(availableMoney())+' ₽';
     $('transferredMoney').textContent=fmt(transferred())+' ₽';
     $('lifetimeMoney').textContent=fmt(money())+' ₽';
-    $('transferBtn').disabled=availableMoney()<1;
+    $('transferBtn').disabled=availableMoney()<1 && !(s.pendingTransfer>0);
+    $('transferBtn').textContent=s.pendingTransfer>0?'Продолжить перевод '+fmt(s.pendingTransfer)+' ₽':'Перевести себе на накопительный счёт';
     $('dailySaving').textContent=fmt(s.cigs*s.pack/s.packsize)+' ₽ в день по прежним расходам';
 }
 function transferSheet() {
-    var amount=availableMoney();
+    var amount=Number(s.pendingTransfer)||availableMoney();
     if(amount<1){announce('Пока нет целого рубля к переводу');return;}
-    openSheet('Пополнить свою копилку','<div class="card"><span class="eyebrow">Сумма к переводу</span><div class="time">'+fmt(amount)+' ₽</div></div><p>1. Открой приложение своего банка.</p><p>2. Переведи эту сумму со своей карты или счёта на собственный накопительный счёт.</p><p>3. Вернись сюда и нажми «Я перевёл деньги».</p><p class="note">Игра не подключена к банку, не проверяет и не выполняет переводы. Подтверждай только после реального перевода. Новые накопления продолжат начисляться.</p><button class="btn" id="confirmTransfer">Я перевёл деньги</button><button class="btn secondary" onclick="closeSheet()">Пока не переводил</button>');
+    s.pendingTransfer=amount;save();
+    openSheet('Пополнить свою копилку','<div class="card"><span class="eyebrow">Сумма к переводу</span><div class="time">'+fmt(amount)+' ₽</div></div><p>1. Открой приложение своего банка.</p><p>2. Переведи эту сумму со своей карты или счёта на собственный накопительный счёт.</p><p>3. Вернись сюда и нажми «Я перевёл деньги».</p><p class="note">Игра не подключена к банку, не проверяет и не выполняет переводы. Подтверждай только после реального перевода. Новые накопления продолжат начисляться.</p><button class="btn" id="confirmTransfer">Я перевёл деньги</button><button class="btn secondary" onclick="cancelTransfer()">Отменить, не переводил</button>');
     $('confirmTransfer').onclick=function(){
-        if(amount>availableMoney()){closeSheet();announce('Сумма изменилась. Проверь её перед подтверждением.');return;}
+        if(s.pendingTransfer!==amount)return;
         s.transfers=validTransfers(s.transfers);
         s.transfers.push({t:Date.now(),amount:amount});
+        s.pendingTransfer=0;
         save();closeSheet();announce('В копилку записано '+fmt(amount)+' ₽!');
     };
 }
+function cancelTransfer(){s.pendingTransfer=0;save();closeSheet();}
 function transferHistory() {
     var items=validTransfers(s.transfers).slice().reverse();
     openSheet('История накоплений','<div class="card"><span class="eyebrow">Подтверждено переводов</span><div class="time">'+fmt(transferred())+' ₽</div><p class="note">Это твои отметки, а не баланс банка.</p></div>'+(items.length?items.map(function(t){return '<div class="item"><div class="ico">↗</div><div style="flex:1"><b>'+fmt(t.amount)+' ₽</b><p>'+esc(new Date(t.t).toLocaleString('ru-RU'))+'</p></div></div>';}).join(''):'<p class="muted">Пока переводов нет. Начни с любой доступной суммы.</p>')+'<button class="btn secondary" onclick="closeSheet()">Закрыть</button>');
@@ -307,7 +311,7 @@ function restoreBackup() { try {
     if (!v_1.started || !Number.isFinite(v_1.start) || v_1.start > Date.now() || v_1.start < 0 || !Number.isFinite(v_1.cigs) || v_1.cigs < 1 || v_1.cigs > 200 || !Number.isFinite(v_1.pack) || v_1.pack < 0 || !Number.isFinite(v_1.packsize) || v_1.packsize < 1 || !Number.isFinite(v_1.xp) || v_1.xp < 0 || !Array.isArray(v_1.journal) || !Array.isArray(v_1.unlocked) || !Array.isArray(v_1.daily) || !Array.isArray(v_1.slips) || !v_1.goal)
         throw 0;
     openSheet('Заменить данные?', "<p>\u0422\u0435\u043A\u0443\u0449\u0438\u0439 \u043F\u0440\u043E\u0433\u0440\u0435\u0441\u0441 \u0431\u0443\u0434\u0435\u0442 \u0437\u0430\u043C\u0435\u043D\u0451\u043D \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u043E\u0439 \u043A\u043E\u043F\u0438\u0435\u0439.</p><button class=\"btn\" id=\"restoreConfirm\">\u0414\u0430, \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C</button><button class=\"btn secondary\" onclick=\"closeSheet()\">\u041E\u0442\u043C\u0435\u043D\u0430</button>");
-    $('restoreConfirm').onclick = function () { s = __assign(__assign({}, fresh()), v_1); s.transfers = validTransfers(s.transfers); save(); closeSheet(); go('home'); announce('Копия восстановлена'); };
+    $('restoreConfirm').onclick = function () { s = __assign(__assign({}, fresh()), v_1); s.transfers = validTransfers(s.transfers); s.pendingTransfer = 0; save(); closeSheet(); go('home'); announce('Копия восстановлена'); };
 }
 catch (e) {
     announce('Копия повреждена или имеет неверный формат');
