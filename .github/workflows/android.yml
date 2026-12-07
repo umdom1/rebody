@@ -1,0 +1,83 @@
+name: Build and verify REBODY Android
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Validate bundled JavaScript
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path('app/src/main/assets/index.html').read_text()
+          scripts = re.findall(r'<script(?:\s[^>]*)?>(.*?)</script>', html, re.S)
+          assert scripts and len(html) > 50000
+          Path('/tmp/rebody-check.js').write_text('\n'.join(scripts))
+          PY
+          node --check /tmp/rebody-check.js
+      - run: gradle :app:assembleDebug --no-daemon
+      - name: Check APK signature, alignment and manifest
+        run: |
+          APK=app/build/outputs/apk/debug/app-debug.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$APK"
+          "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -v 4 "$APK"
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK"
+          mkdir -p dist
+          cp "$APK" dist/ReBody-1.2.apk
+          sha256sum dist/ReBody-1.2.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ReBody-1.2-APK
+          path: dist/ReBody-1.2.apk
+          if-no-files-found: error
+  emulator:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ReBody-1.2-APK
+          path: dist
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Install and launch in Android emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 29
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          script: |
+            adb install -r dist/ReBody-1.2.apk
+            adb shell am start -W -n ru.twoden.rebody/.MainActivity
+            sleep 5
+            adb shell pidof ru.twoden.rebody
+            adb shell uiautomator dump /sdcard/rebody.xml
+            adb pull /sdcard/rebody.xml rebody.xml
+            python3 -c "from pathlib import Path; s=Path('rebody.xml').read_text(); assert 'ru.twoden.rebody' in s and ('Восстанови себя' in s or 'Начать' in s or 'RE:BODY' in s), s"
+            adb exec-out screencap -p > rebody-emulator.png
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Android-emulator-check
+          path: |
+            rebody.xml
+            rebody-emulator.png
