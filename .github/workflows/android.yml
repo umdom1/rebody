@@ -39,12 +39,12 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/zipalign" -c -v 4 "$APK"
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK"
           mkdir -p dist
-          cp "$APK" dist/ReBody-1.2.apk
-          sha256sum dist/ReBody-1.2.apk
+          cp "$APK" dist/ReBody-1.3.apk
+          sha256sum dist/ReBody-1.3.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: ReBody-1.2-APK
-          path: dist/ReBody-1.2.apk
+          name: ReBody-1.3-APK
+          path: dist/ReBody-1.3.apk
           if-no-files-found: error
   emulator:
     needs: build
@@ -52,7 +52,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: ReBody-1.2-APK
+          name: ReBody-1.3-APK
           path: dist
       - name: Enable KVM
         run: |
@@ -67,18 +67,18 @@ jobs:
           target: google_apis
           disable-animations: true
           script: |
-            adb install -r dist/ReBody-1.2.apk
+            adb install -r dist/ReBody-1.3.apk
             adb shell am start -W -n ru.twoden.rebody/.MainActivity
-            sleep 5
+            sleep 10
             adb shell pidof ru.twoden.rebody
-            adb shell uiautomator dump /sdcard/rebody.xml
-            adb pull /sdcard/rebody.xml rebody.xml
-            python3 -c "from pathlib import Path; s=Path('rebody.xml').read_text(); assert 'ru.twoden.rebody' in s and ('Восстанови себя' in s or 'Начать' in s or 'RE:BODY' in s), s"
             adb exec-out screencap -p > rebody-emulator.png
+            adb logcat -d -s ReBodyWeb > rebody-webview.log
+            cat rebody-webview.log
+            grep -q 'GameReady=true' rebody-webview.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: Android-emulator-check
           path: |
-            rebody.xml
+            rebody-webview.log
             rebody-emulator.png
