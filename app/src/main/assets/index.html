@@ -1,0 +1,293 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#07141d"><title>RE:BODY — Восстанови себя</title><style>
+:root{color-scheme:dark;--bg:#07141d;--panel:#10242e;--line:#25414c;--mint:#83f5cf;--muted:#91a9b5;--white:#f0f9f8;--orange:#ffc080}*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;color:var(--white);font:15px/1.5 system-ui,-apple-system,sans-serif;background:radial-gradient(ellipse at 50% 20%,#123b40 0,transparent 55%),var(--bg);min-height:100vh}button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit;border:0;touch-action:manipulation}button:focus-visible,input:focus-visible{outline:2px solid var(--mint)}button:active{transform:scale(.97)}.app{max-width:620px;margin:auto;padding:20px 16px 106px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.brand{font-size:11px;font-weight:800;letter-spacing:3px;color:var(--mint)}.pill{font-size:11px;border:1px solid var(--line);border-radius:100px;padding:7px 10px;color:var(--mint);background:#102932}.hero h1{font-size:35px;line-height:1.04;letter-spacing:-1.6px;margin:6px 0 12px}.muted{color:var(--muted);font-size:13px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:var(--mint);text-transform:uppercase}.card{background:linear-gradient(145deg,#15303a,#0d202a);border:1px solid var(--line);border-radius:22px;padding:16px;margin:12px 0;box-shadow:0 12px 32px #0002}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.time{font-size:30px;font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums}.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.stat{padding:13px;background:#10252e;border-radius:16px;border:1px solid var(--line)}.stat strong{font-size:23px;display:block;letter-spacing:-.7px}.stat small{color:var(--muted)}.bodycard{position:relative;overflow:hidden;padding:15px 11px 9px;background:radial-gradient(ellipse at 50% 42%,#234a4d,#0c212a 63%)}.bodycard:before{content:'';position:absolute;inset:0;background:linear-gradient(#8af9db09 1px,transparent 1px),linear-gradient(90deg,#8af9db09 1px,transparent 1px);background-size:25px 25px;pointer-events:none}.bodycard>.row,.bodycard>p{position:relative;z-index:1}.bodycard svg{display:block;width:100%;height:auto;max-height:430px}.organ{pointer-events:bounding-box;cursor:pointer;outline:none;transition:opacity .3s;filter:url(#glow)}.organ:focus-visible,.organ:hover{stroke:#fff;stroke-width:2}.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.flow{stroke-dasharray:4 10;animation:flow 5s linear infinite}@keyframes pulse{50%{transform:scale(1.055)}}@keyframes flow{to{stroke-dashoffset:-56}}.btn{display:block;width:100%;padding:15px 16px;background:var(--mint);color:#08241f;font-weight:800;border-radius:15px;margin-top:12px;text-align:center}.btn.secondary{background:#19333e;color:var(--white);border:1px solid #33515b}.btn.sos{background:linear-gradient(110deg,#ffba83,#f8d8a1);color:#2c1c18;box-shadow:0 10px 24px #ffb07820}.btn.small{font-size:13px;padding:11px;margin:0;width:auto}.nav{position:fixed;bottom:0;left:0;right:0;background:#0b1c25f5;border-top:1px solid #28434d;z-index:8;padding:8px 8px max(10px,env(safe-area-inset-bottom));display:flex;justify-content:center;backdrop-filter:blur(16px)}.nav button{background:none;color:var(--muted);font-size:11px;flex:1;max-width:122px;padding:6px 2px}.nav button span{display:block;font-size:23px;line-height:1.1;margin-bottom:5px}.nav button.active{color:var(--mint);font-weight:750}.page{display:none}.page.active{display:block;animation:appear .24s ease-out}@keyframes appear{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}h2{font-size:26px;letter-spacing:-.7px;margin:6px 0 12px}h3{margin:0 0 5px;font-size:17px}p{margin:7px 0 12px} .progress{height:7px;background:#29414a;border-radius:10px;overflow:hidden;margin:12px 0 7px}.progress i{display:block;height:100%;background:linear-gradient(90deg,#42b4ab,#a0f4bd);border-radius:10px;transition:width .4s}.item{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.ico{flex:none;width:38px;height:38px;border-radius:12px;background:#23414a;display:grid;place-items:center;font-size:20px}.item p{margin:4px 0;color:var(--muted);font-size:13px}.item b{font-size:14px}.tag{color:var(--mint);font-size:11px;font-weight:750}.locked{opacity:.55}.field{display:block;margin:14px 0;color:var(--muted);font-size:13px}.field input,.field select,.field textarea{display:block;width:100%;padding:13px;border:1px solid #34515b;border-radius:12px;color:var(--white);background:#0b1b25;margin-top:6px;font-size:16px}.field input[type=range]{padding:0;accent-color:var(--mint)}.overlay{display:none;position:fixed;inset:0;z-index:20;background:#020b12cc;align-items:flex-end;justify-content:center;padding:0;backdrop-filter:blur(7px)}.overlay.open{display:flex}.sheet{background:#132b35;border:1px solid #34515b;border-radius:26px 26px 0 0;padding:22px 18px max(26px,env(safe-area-inset-bottom));width:100%;max-width:620px;max-height:92vh;overflow:auto;box-shadow:0 -20px 60px #0007}.close{background:#29434d;border-radius:50%;width:36px;height:36px;font-size:22px;flex:none}.gameboard{position:relative;height:270px;border:1px solid #385764;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at center,#1d434a,#0b1b25);margin:14px 0}.bubble{position:absolute;width:60px;height:60px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#c7e9e9,#486477 45%,#152a38 90%);border:1px solid #a3c4cf;box-shadow:0 0 18px #98b7d233;display:grid;place-items:center;font-size:20px;animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px)}}.breath{width:142px;height:142px;border-radius:50%;background:radial-gradient(circle,#b2ffe5,#4cbaad 45%,#153d47 70%);box-shadow:0 0 55px #70f8d344;display:grid;place-items:center;color:#092922;font-weight:800;margin:60px auto;transition:transform 1s;transform:scale(.85)}.breath.in{transform:scale(1.3);transition:transform 4s linear}.breath.out{transform:scale(.85);transition:transform 6s linear}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:15px 0}.tile{min-height:56px;border-radius:12px;background:#24434e;font-size:25px}.tile.done{background:#234c41;color:var(--mint);opacity:.7}.toast{position:fixed;bottom:83px;left:50%;transform:translateX(-50%);z-index:40;background:#9af7d5;color:#10362e;border-radius:30px;padding:10px 16px;font-weight:750;font-size:13px;max-width:90%;display:none;white-space:normal}.toast.show{display:block}.note{font-size:12px;color:var(--muted);line-height:1.55}.danger{color:#ffb5a4}.badgegrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.award{padding:16px 10px;border:1px solid var(--line);background:#10252e;border-radius:16px;text-align:center}.award span{font-size:29px;display:block}.award b{display:block;font-size:13px;margin:6px 0}.award small{font-size:11px;color:var(--muted)}.chip{background:#1b3943;border:1px solid #33515b;border-radius:100px;padding:9px 12px;font-size:12px;margin:4px 3px 4px 0}.chip.selected{background:var(--mint);color:#08241f}.sectionhead{margin:22px 0 10px}.source{overflow-wrap:anywhere;font-size:12px;color:#a6c6d0}.daybar{height:8px;background:#263f49;border-radius:5px;flex:1;overflow:hidden}.daybar i{display:block;background:var(--mint);height:100%}.bodylabels{font-size:10px;fill:#d7e9e8;letter-spacing:.3px}.callout{stroke:#79a6ab;stroke-width:.7;fill:none}.ticker{font-size:11px;color:var(--mint);letter-spacing:1.3px}.hide{display:none!important}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}@media(max-width:350px){.app{padding:14px 10px 100px}.hero h1{font-size:30px}.time{font-size:25px}}
+</style></head><body><noscript><div style="position:fixed;inset:0;z-index:9999;background:#07141d;color:white;padding:28px;font:18px/1.6 sans-serif"><h2>RE:BODY</h2>Для запуска игры нужен JavaScript. Если вы открыли файл внутри чата, почты или файлового просмотрщика, скачайте его и откройте в Chrome или другом полноценном браузере с включённым JavaScript.</div></noscript><main class="app"><header class="top"><div><div class="brand">RE:BODY</div><div class="muted">Бросить курить</div></div><button class="pill" id="level" onclick="go('awards')">УРОВЕНЬ 1 · 0 XP</button></header>
+<section id="home" class="page active"><div class="hero"><div class="eyebrow">Миссия 01 / возвращение к себе</div><h1>Твой организм.<br>Твоя победа.</h1><p class="muted" id="greeting">Каждый день без сигарет имеет значение.</p></div><div class="card"><div class="row"><div><div class="eyebrow">Без сигарет</div><div id="timer" class="time">0д 00:00:00</div></div><div style="font-size:29px;color:var(--mint)">◉</div></div><div class="progress"><i id="nextbar" style="width:0%"></i></div><div class="row"><span class="note" id="nexttext">Следующая веха</span><span class="tag" id="nextleft"></span></div></div>
+<button class="btn sos" onclick="openSOS()">ХОЧУ КУРИТЬ · начать миссию</button><div class="card bodycard"><div class="row" style="padding:0 5px"><div><div class="eyebrow">Биосистема / интерактив</div><h3>Внутри тебя</h3></div><span class="pill" id="bodyStage">Этап 01</span></div><svg viewBox="0 0 340 430" role="group" aria-label="Интерактивная карта органов"><defs><radialGradient id="skin"><stop stop-color="#497b80" stop-opacity=".6"/><stop offset="1" stop-color="#1c414c" stop-opacity=".7"/></radialGradient><radialGradient id="lung"><stop stop-color="#f1b1b1"/><stop offset="1" stop-color="#a24d73"/></radialGradient><radialGradient id="heart"><stop stop-color="#ffb39e"/><stop offset="1" stop-color="#b33b58"/></radialGradient><radialGradient id="brain"><stop stop-color="#ddc4ff"/><stop offset="1" stop-color="#716cbb"/></radialGradient><linearGradient id="liver" x2="1" y2="1"><stop stop-color="#e1ab83"/><stop offset="1" stop-color="#855451"/></linearGradient><filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#70c9c4" opacity=".15"><circle cx="170" cy="195" r="120"/><circle cx="170" cy="195" r="104"/><path d="M170 8V425M15 195H325" stroke-dasharray="3 7"/></g><path d="M170 19C145 19 135 38 139 60L145 77 156 87 154 101C135 108 113 108 101 127L80 183 61 255Q59 263 67 268L77 265 109 197 119 168 120 222 115 264 130 297 140 404Q145 416 156 408L169 299 181 408Q193 416 199 404L210 297 225 264 220 222 221 168 231 197 263 265 273 268Q281 263 279 255L260 183 239 127C227 108 205 108 186 101L184 87 195 77 201 60C205 38 195 19 170 19Z" fill="url(#skin)" stroke="#71b8bc" stroke-width="1.3"/><path d="M170 91V290M170 163L122 146 99 205 73 253M170 163L218 146 241 205 267 253M170 275L150 319 149 395M170 275L190 319 191 395" fill="none" stroke="#fa777c" stroke-width="3" opacity=".45"/><path class="flow" d="M165 91V281L146 324 146 395M175 281L194 324 194 395M170 160L115 153 72 253M170 160L225 153 268 253" fill="none" stroke="#8ef2e5" stroke-width="2" opacity=".8"/>
+<g class="organ" tabindex="0" role="button" aria-label="Мозг" onclick="organ('brain')" fill="url(#brain)"><path d="M170 35C160 28 147 36 148 45 140 51 146 62 153 64 154 72 165 73 170 68 177 74 188 70 189 63 198 58 196 48 191 44 191 35 179 28 170 35Z"/><path d="M170 36V67M151 45q10-2 10 8M149 59q11-5 15 4M189 45q-10-2-10 8M191 59q-11-5-15 4" fill="none" stroke="#f2dfff" stroke-width="1.1" opacity=".7"/></g>
+<g class="organ" tabindex="0" role="button" aria-label="Лёгкие" onclick="organ('lungs')" fill="url(#lung)"><path d="M161 115C149 108 135 119 128 133 119 151 121 173 132 182 140 188 156 185 162 178L163 138Z"/><path d="M179 115C191 108 205 119 212 133 221 151 219 173 208 182 200 188 184 185 178 178L177 138Z"/><path d="M170 103V137L150 151 138 171M170 137L190 151 202 171M150 151L140 141M190 151L200 141" fill="none" stroke="#f4d0d0" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="organ pulse" tabindex="0" role="button" aria-label="Сердце" onclick="organ('heart')"><path d="M171 158C165 145 150 151 151 162 151 175 163 184 175 193 186 181 196 167 192 158 187 149 178 149 171 158Z" fill="url(#heart)"/><path d="M172 155L170 145 177 141M182 155L187 145" stroke="#ffc4b9" stroke-width="2" fill="none"/></g>
+<g class="organ" tabindex="0" role="button" aria-label="Печень" onclick="organ('liver')"><path d="M130 196Q150 185 180 197L201 202Q196 215 174 222L139 222Q126 219 130 196Z" fill="url(#liver)"/><path d="M165 195L169 220" stroke="#f4cba0" opacity=".6"/></g><g class="organ" tabindex="0" role="button" aria-label="Почки" onclick="organ('kidneys')" fill="url(#heart)"><path d="M140 230C124 224 123 248 132 254 143 259 150 248 144 242 150 235 146 231 140 230Z"/><path d="M200 230C216 224 217 248 208 254 197 259 190 248 196 242 190 235 194 231 200 230Z"/><path d="M143 243Q151 254 165 272M197 243Q189 254 175 272" fill="none" stroke="#f1b9a2" stroke-width="1.5"/></g><g class="organ" tabindex="0" role="button" aria-label="Сосуды" onclick="organ('vessels')"><circle cx="151" cy="315" r="11" fill="#1f555e" stroke="#8df5d9"/><path d="M147 308V322M155 308V322" stroke="#8df5d9" stroke-width="2"/></g>
+<g class="bodylabels"><g onclick="organ('brain')" style="cursor:pointer"><path class="callout" d="M145 48H74L63 40H10"/><text x="10" y="35">МОЗГ</text><text x="10" y="48" fill="#8eb0b6">Фокус</text></g><g onclick="organ('lungs')" style="cursor:pointer"><path class="callout" d="M213 143H269L278 133H330"/><text x="330" y="128" text-anchor="end">ЛЁГКИЕ</text><text x="330" y="141" text-anchor="end" fill="#8eb0b6">Дыхание</text></g><g onclick="organ('heart')" style="cursor:pointer"><path class="callout" d="M150 174H83L65 162H10"/><text x="10" y="157">СЕРДЦЕ</text><text x="10" y="170" fill="#8eb0b6">Ритм</text></g><g onclick="organ('liver')" style="cursor:pointer"><path class="callout" d="M201 211H271L280 201H330"/><text x="330" y="196" text-anchor="end">ПЕЧЕНЬ</text><text x="330" y="209" text-anchor="end" fill="#8eb0b6">Обмен</text></g><g onclick="organ('kidneys')" style="cursor:pointer"><path class="callout" d="M129 241H80L65 232H10"/><text x="10" y="227">ПОЧКИ</text><text x="10" y="240" fill="#8eb0b6">Фильтрация</text></g><g onclick="organ('vessels')" style="cursor:pointer"><path class="callout" d="M162 315H259L275 307H330"/><text x="330" y="302" text-anchor="end">СОСУДЫ</text><text x="330" y="315" text-anchor="end" fill="#8eb0b6">Кровоток</text></g></g><g fill="#a5ffe2" opacity=".7"><circle cx="96" cy="98" r="1.6"/><circle cx="242" cy="91" r="1.2"/><circle cx="87" cy="292" r="1.8"/><circle cx="250" cy="355" r="1.6"/></g></svg><p class="note" style="text-align:center;margin:0 0 6px">Нажми на орган · визуализация условная</p><div class="grid" style="position:relative"><button class="btn secondary small" onclick="organ('sleep')">☾ Сон и энергия</button><button class="btn secondary small" onclick="organ('senses')">✧ Вкус и запах</button></div></div>
+<div class="grid"><div class="stat"><small>Не выкурено ≈</small><strong id="savedCigs">0</strong><small>сигарет</small></div><div class="stat"><small>Сэкономлено ≈</small><strong id="savedMoney">0 ₽</strong><small>по прежней привычке</small></div></div><button class="btn secondary" onclick="checkin()">Отметить самочувствие</button><p class="note">Игровой прогресс не является измерением здоровья. Реальные изменения индивидуальны.</p></section>
+<section id="timeline" class="page"><div class="eyebrow">Научные ориентиры</div><h2>Путь восстановления</h2><p class="muted">Типичные изменения после прекращения курения. Сроки приблизительные.</p><div class="card" id="milestones"></div><button class="btn secondary" onclick="sources()">Источники и оговорки</button></section>
+<section id="missions" class="page"><div class="eyebrow">Практика / игра</div><h2>Миссии свободы</h2><p class="muted">Вместо перекура — короткое переключение внимания. Можно играть сколько угодно, без наказаний.</p><div class="card"><div class="row"><div><div class="eyebrow">Сегодня</div><h3 id="dailyTitle">Миссия дня</h3></div><span class="tag">+30 XP</span></div><p id="dailyDesc"></p><button class="btn" id="dailyBtn" onclick="finishDaily()">Выполнено</button></div><div class="card"><div class="row"><div><h3>01 / Рассеять дым</h3><p class="muted">12 касаний · внимательность</p></div><div class="ico">◌</div></div><button class="btn secondary" onclick="startGame('smoke')">Играть</button></div><div class="card"><div class="row"><div><h3>02 / Спокойный ритм</h3><p class="muted">60 секунд · комфортное дыхание</p></div><div class="ico">◎</div></div><button class="btn secondary" onclick="startGame('breath')">Играть</button></div><div class="card"><div class="row"><div><h3>03 / Нейросвязи</h3><p class="muted">6 пар · память и внимание</p></div><div class="ico">✧</div></div><button class="btn secondary" onclick="startGame('memory')">Играть</button></div><button class="btn sos" onclick="openSOS()">Нужна помощь при тяге</button></section>
+<section id="awards" class="page"><div class="eyebrow">Коллекция достижений</div><h2>Твои победы</h2><div class="card"><div class="row"><div><div class="eyebrow">Игровой уровень</div><div class="time" id="awardLevel">1</div></div><div style="font-size:43px">✦</div></div><div class="progress"><i id="xpbar"></i></div><p class="muted" id="xptext"></p></div><div class="badgegrid" id="badges"></div><p class="note">Достижения и опыт сохраняются, даже если ты решил начать новую серию.</p></section>
+<section id="profile" class="page"><div class="eyebrow">Личное пространство</div><h2>Мой путь</h2><div class="card"><h3>Дневник самочувствия</h3><p class="muted">Сон, настроение, энергия и тяга — только по твоим отметкам.</p><button class="btn" onclick="checkin()">Новая запись</button><div id="journal"></div></div><div class="card"><h3>Цель накопления</h3><div id="goalshow"></div><button class="btn secondary" onclick="editGoal()">Изменить цель</button></div><div class="card"><h3>Настройки</h3><p class="muted" id="settingsSummary"></p><button class="btn secondary" onclick="setup(true)">Изменить исходные данные</button><button class="btn secondary" onclick="slip()">Я выкурил сигарету</button><button class="btn secondary" onclick="sources()">О здоровье и источниках</button><button class="btn secondary" onclick="backup()">Резервная копия / восстановление</button></div><p class="note">Данные хранятся на устройстве. Сервер, реклама и аккаунт не используются.</p></section>
+</main><nav class="nav"><button data-page="home" class="active" onclick="go('home')"><span>◉</span>Организм</button><button data-page="timeline" onclick="go('timeline')"><span>≋</span>Прогресс</button><button data-page="missions" onclick="go('missions')"><span>✦</span>Миссии</button><button data-page="awards" onclick="go('awards')"><span>♜</span>Награды</button><button data-page="profile" onclick="go('profile')"><span>◈</span>Профиль</button></nav><div class="overlay" id="overlay"><div class="sheet" id="sheet"></div></div><div class="toast" id="toast" role="status"></div>
+<script>
+/* Compatibility with older Android WebView versions. */
+if (!String.prototype.padStart) String.prototype.padStart = function(n,c){var v=String(this);c=c||' ';while(v.length<n)v=c+v;return v.slice(-Math.max(n,String(this).length));};
+if (!Array.prototype.includes) Array.prototype.includes=function(v){return this.indexOf(v)!==-1;};
+if (!Array.prototype.find) Array.prototype.find=function(f){for(var i=0;i<this.length;i++)if(f(this[i],i,this))return this[i];};
+if (!Number.isFinite) Number.isFinite=function(v){return typeof v==='number'&&isFinite(v);};
+'use strict';
+var __assign = (this && this.__assign) || function () {
+    __assign = Object.assign || function(t) {
+        for (var s, i = 1, n = arguments.length; i < n; i++) {
+            s = arguments[i];
+            for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p))
+                t[p] = s[p];
+        }
+        return t;
+    };
+    return __assign.apply(this, arguments);
+};
+var __values = (this && this.__values) || function(o) {
+    var s = typeof Symbol === "function" && Symbol.iterator, m = s && o[s], i = 0;
+    if (m) return m.call(o);
+    if (o && typeof o.length === "number") return {
+        next: function () {
+            if (o && i >= o.length) o = void 0;
+            return { value: o && o[i++], done: !o };
+        }
+    };
+    throw new TypeError(s ? "Object is not iterable." : "Symbol.iterator is not defined.");
+};
+var __read = (this && this.__read) || function (o, n) {
+    var m = typeof Symbol === "function" && o[Symbol.iterator];
+    if (!m) return o;
+    var i = m.call(o), r, ar = [], e;
+    try {
+        while ((n === void 0 || n-- > 0) && !(r = i.next()).done) ar.push(r.value);
+    }
+    catch (error) { e = { error: error }; }
+    finally {
+        try {
+            if (r && !r.done && (m = i["return"])) m.call(i);
+        }
+        finally { if (e) throw e.error; }
+    }
+    return ar;
+};
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
+var $ = function (id) { return document.getElementById(id); }, DAY = 86400000, H = 3600000, KEY = 'rebody.v1';
+var fresh = function () { return ({ started: false, start: Date.now(), first: Date.now(), cigs: 20, pack: 200, packsize: 20, years: 0, xp: 0, unlocked: [], journal: [], daily: [], slips: [], previousAvoided: 0, previousMoney: 0, goal: { name: '', cost: 0 }, games: 0, sos: 0 }); };
+var s = fresh();
+try {
+    var old = JSON.parse(localStorage.getItem(KEY));
+    if (old && old.started)
+        s = __assign(__assign({}, s), old);
+}
+catch (e) { }
+var storageOK = true;
+try {
+    localStorage.setItem(KEY + '.check', '1');
+    localStorage.removeItem(KEY + '.check');
+}
+catch (e) {
+    storageOK = false;
+}
+var save = function () { try {
+    localStorage.setItem(KEY, JSON.stringify(s));
+}
+catch (e) {
+    storageOK = false;
+} };
+var fmt = function (n) { return Math.floor(Math.max(0, n)).toLocaleString('ru-RU'); };
+var pad = function (n) { return String(n).padStart(2, '0'); };
+var localDate = function (t) { var d = new Date(t); return "".concat(d.getFullYear(), "-").concat(pad(d.getMonth() + 1), "-").concat(pad(d.getDate()), "T").concat(pad(d.getHours()), ":").concat(pad(d.getMinutes())); };
+var dateKey = function () { return localDate(Date.now()).slice(0, 10); };
+var esc = function (v) { return String(v !== null && v !== void 0 ? v : '').replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]); }); };
+var elapsed = function () { return Math.max(0, Date.now() - s.start); };
+var avoided = function () { return s.previousAvoided + elapsed() / DAY * s.cigs; };
+var money = function () { return s.previousMoney + elapsed() / DAY * s.cigs * s.pack / s.packsize; };
+var milestones = [{ t: 20 * 60000, l: '20 минут', i: '♥', a: 'Сердце', d: 'Частота сердечных сокращений и давление начинают снижаться.' }, { t: 12 * H, l: '12 часов', i: '◉', a: 'Кровь', d: 'Уровень угарного газа в крови приближается к обычному.' }, { t: 48 * H, l: '48 часов', i: '✧', a: 'Вкус и запах', d: 'Обоняние и вкус могут становиться более выраженными.' }, { t: 72 * H, l: '72 часа', i: '≈', a: 'Дыхание', d: 'Бронхи могут расслабляться, дыхание может стать легче.' }, { t: 14 * DAY, l: '2–12 недель', i: '↗', a: 'Кровообращение', d: 'В этот период обычно улучшаются кровообращение и функция лёгких.' }, { t: 30 * DAY, l: '1–9 месяцев', i: '◌', a: 'Лёгкие', d: 'В течение этого периода кашель и одышка могут уменьшаться.' }, { t: 365 * DAY, l: '1 год', i: '♥', a: 'Сердце', d: 'Риск ишемической болезни сердца существенно ниже по сравнению с продолжающими курить.' }, { t: 5 * 365 * DAY, l: '5–10 лет', i: '✦', a: 'Долгосрочный риск', d: 'Со временем снижаются риски инсульта и ряда онкологических заболеваний.' }, { t: 10 * 365 * DAY, l: '10 лет', i: '◉', a: 'Долгосрочный риск', d: 'Риск смерти от рака лёгких примерно вдвое ниже, чем у продолжающих курить (в среднем).' }];
+var organData = { lungs: ['Лёгкие', '≈', 'Прекращение контакта с табачным дымом позволяет дыхательным путям восстанавливаться. Кашель иногда временно усиливается. В течение месяцев кашель и одышка могут уменьшаться.', 'Не все повреждения обратимы. Изображение не показывает состояние лёгких.', '72 часа → 1–9 месяцев', [2, 3, 4, 5]], heart: ['Сердце', '♥', 'После отказа от сигарет пульс начинает снижаться. В течение последующих лет уменьшается риск сердечно-сосудистых заболеваний.', 'Мы не измеряем пульс или давление.', '20 минут → годы', [0, 6]], vessels: ['Сосуды и кровь', '↗', 'После прекращения курения снижается воздействие угарного газа. В последующие недели улучшается кровообращение.', 'Уровень кислорода и состояние сосудов требуют измерений.', '12 часов → 2–12 недель', [1, 4, 7]], brain: ['Мозг и привычки', '✧', 'Мозг постепенно приспосабливается к отсутствию никотина. В первые дни возможны раздражительность, тяга и сложности с концентрацией. Обычно симптомы ослабевают со временем.', 'Универсального срока восстановления мозга нет. Отмечай собственное состояние.', 'Первые дни и недели', []], liver: ['Печень', '◈', 'Отказ от табачного дыма уменьшает воздействие содержащихся в нём вредных веществ. Печень участвует в обмене веществ, но её состояние зависит от многих факторов.', 'Нет универсального календаря «очистки печени». Игра не оценивает функцию печени.', 'Индивидуально', []], kidneys: ['Почки', '◈', 'Отказ от курения полезен для долгосрочного здоровья сосудов и помогает снизить некоторые риски заболеваний.', 'Функция почек не определяется временем без сигарет. Для оценки нужны медицинские данные.', 'Индивидуально', []], sleep: ['Сон и энергия', '☾', 'В начале отказа от никотина сон может временно нарушаться. С течением времени симптомы отмены часто уменьшаются. У каждого свой ритм.', 'Отмечай качество сна и энергию в дневнике.', 'Индивидуально', []], senses: ['Вкус и обоняние', '✧', 'Примерно через двое суток вкус и запах могут стать более выраженными.', 'Эффект и сроки индивидуальны.', 'Около 48 часов', [2]] };
+var badgesDef = [['start', '◉', 'Первый шаг', 'Начало пути', function () { return s.started; }], ['d1', '☀', 'Первые сутки', '24 часа без сигарет', function () { return elapsed() >= DAY; }], ['d3', '✧', 'Три дня', '72 часа', function () { return elapsed() >= 3 * DAY; }], ['d7', '♜', 'Неделя свободы', '7 дней', function () { return elapsed() >= 7 * DAY; }], ['d30', '♕', 'Месяц свободы', '30 дней', function () { return elapsed() >= 30 * DAY; }], ['d100', '✦', 'Сотня', '100 дней', function () { return elapsed() >= 100 * DAY; }], ['year', '♛', 'Год свободы', '365 дней', function () { return elapsed() >= 365 * DAY; }], ['game', '◎', 'Первая миссия', '1 мини-игра', function () { return s.games >= 1; }], ['g10', '✹', 'Мастер миссий', '10 мини-игр', function () { return s.games >= 10; }], ['diary', '▤', 'Внимание к себе', '3 записи', function () { return s.journal.length >= 3; }], ['sos', '♥', 'Момент выбора', 'Обращение за поддержкой', function () { return s.sos >= 1; }], ['daily', '✓', 'Новая привычка', '7 ежедневных миссий', function () { return s.daily.length >= 7; }]];
+var page = 'home', gameTimer = null, toastTimer = null, modalLocked = false;
+function announce(t) { $('toast').textContent = t; $('toast').classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(function () { return $('toast').classList.remove('show'); }, 2500); }
+function awardCheck() {
+    var e_1, _a;
+    var changed = false;
+    try {
+        for (var badgesDef_1 = __values(badgesDef), badgesDef_1_1 = badgesDef_1.next(); !badgesDef_1_1.done; badgesDef_1_1 = badgesDef_1.next()) {
+            var b = badgesDef_1_1.value;
+            if (!s.unlocked.includes(b[0]) && b[4]()) {
+                s.unlocked.push(b[0]);
+                s.xp += 25;
+                changed = true;
+            }
+        }
+    }
+    catch (e_1_1) { e_1 = { error: e_1_1 }; }
+    finally {
+        try {
+            if (badgesDef_1_1 && !badgesDef_1_1.done && (_a = badgesDef_1.return)) _a.call(badgesDef_1);
+        }
+        finally { if (e_1) throw e_1.error; }
+    }
+    if (changed)
+        save();
+}
+function tick() { if (!s.started)
+    return; var ms = elapsed(), sec = Math.floor(ms / 1000); $('timer').textContent = "".concat(Math.floor(sec / 86400), "\u0434 ").concat(pad(Math.floor(sec / 3600) % 24), ":").concat(pad(Math.floor(sec / 60) % 60), ":").concat(pad(sec % 60)); $('savedCigs').textContent = fmt(avoided()); $('savedMoney').textContent = fmt(money()) + ' ₽'; var next = milestones.find(function (m) { return m.t > ms; }), prev = milestones.filter(function (m) { return m.t <= ms; }).slice(-1)[0]; $('nexttext').textContent = next ? 'Следующий ориентир: ' + next.l : 'Все ориентиры открыты'; $('nextleft').textContent = next ? left(next.t - ms) : '✓'; $('nextbar').style.width = (next ? Math.max(0, (ms - ((prev === null || prev === void 0 ? void 0 : prev.t) || 0)) / (next.t - ((prev === null || prev === void 0 ? void 0 : prev.t) || 0)) * 100) : 100) + '%'; var stage = 1 + milestones.filter(function (m) { return ms >= m.t; }).length; $('bodyStage').textContent = 'Этап ' + pad(stage); document.querySelectorAll('.organ').forEach(function (el) { el.style.opacity = String(Math.min(1, .48 + stage * .07)); }); awardCheck(); $('level').textContent = "\u0423\u0420\u041E\u0412\u0415\u041D\u042C ".concat(1 + Math.floor(s.xp / 100), " \u00B7 ").concat(s.xp, " XP"); }
+function left(ms) { if (ms < 60000)
+    return '< 1 мин'; if (ms < H)
+    return Math.ceil(ms / 60000) + ' мин'; if (ms < DAY)
+    return Math.ceil(ms / H) + ' ч'; return Math.ceil(ms / DAY) + ' д'; }
+function go(p) { page = p; document.querySelectorAll('.page').forEach(function (el) { return el.classList.toggle('active', el.id === p); }); document.querySelectorAll('.nav button').forEach(function (el) { return el.classList.toggle('active', el.dataset.page === p); }); render(); window.scrollTo(0, 0); }
+function render() { tick(); if (page === 'timeline')
+    $('milestones').innerHTML = milestones.map(function (m) { return "<div class=\"item ".concat(elapsed() < m.t ? 'locked' : '', "\"><div class=\"ico\">").concat(m.i, "</div><div><span class=\"tag\">").concat(elapsed() >= m.t ? '✓ Ориентир достигнут' : '◷ ' + left(m.t - elapsed()), "</span><h3>").concat(m.l, " \u00B7 ").concat(m.a, "</h3><p>").concat(m.d, "</p></div></div>"); }).join(''); if (page === 'awards') {
+    $('awardLevel').textContent = 1 + Math.floor(s.xp / 100);
+    $('xpbar').style.width = s.xp % 100 + '%';
+    $('xptext').textContent = "".concat(s.xp, " XP \u00B7 ").concat(100 - s.xp % 100, " XP \u0434\u043E \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0433\u043E \u0443\u0440\u043E\u0432\u043D\u044F");
+    $('badges').innerHTML = badgesDef.map(function (b) { return "<div class=\"award ".concat(s.unlocked.includes(b[0]) ? '' : 'locked', "\"><span>").concat(b[1], "</span><b>").concat(b[2], "</b><small>").concat(b[3], "</small><br><small>").concat(s.unlocked.includes(b[0]) ? 'ОТКРЫТО' : 'ВПЕРЕДИ', "</small></div>"); }).join('');
+} if (page === 'missions') {
+    var tasks = [['Стакан воды', 'Вместо привычного перекура выпей стакан воды.'], ['Пять минут движения', 'Прогуляйся в комфортном темпе или потянись.'], ['Смена привычки', 'Выбери другое действие после кофе или еды.'], ['Моя причина', 'Вспомни и запиши одну причину, ради которой бросаешь.'], ['Чистое пространство', 'Убери предметы, напоминающие о перекуре.'], ['Поддержка', 'Поговори с человеком, который поддерживает твою цель.'], ['Спокойная пауза', 'Отложи дела на минуту и расслабь плечи.']];
+    var d = tasks[new Date().getDay()];
+    $('dailyTitle').textContent = d[0];
+    $('dailyDesc').textContent = d[1];
+    $('dailyBtn').disabled = s.daily.includes(dateKey());
+    $('dailyBtn').textContent = $('dailyBtn').disabled ? '✓ Уже выполнено' : 'Выполнено · +30 XP';
+} if (page === 'profile') {
+    $('settingsSummary').textContent = "".concat(s.cigs, " \u0441\u0438\u0433./\u0434\u0435\u043D\u044C \u00B7 ").concat(s.pack, " \u20BD \u0437\u0430 ").concat(s.packsize, " \u0448\u0442. \u00B7 \u0441\u0442\u0430\u0436 ").concat(s.years, " \u043B\u0435\u0442 \u00B7 \u0441 ").concat(new Date(s.start).toLocaleString('ru-RU'));
+    $('journal').innerHTML = s.journal.length ? s.journal.slice().reverse().slice(0, 14).map(function (j) { return "<div class=\"item\"><div class=\"ico\">\u263E</div><div style=\"flex:1\"><b>".concat(new Date(j.t).toLocaleDateString('ru-RU'), "</b><p>\u0421\u043E\u043D ").concat(j.sleep, "/5 \u00B7 \u042D\u043D\u0435\u0440\u0433\u0438\u044F ").concat(j.energy, "/5 \u00B7 \u041D\u0430\u0441\u0442\u0440\u043E\u0435\u043D\u0438\u0435 ").concat(j.mood, "/5 \u00B7 \u0422\u044F\u0433\u0430 ").concat(j.crave, "/5</p><p>").concat(esc(j.note), "</p></div></div>"); }).join('') : '<p class="note">Пока нет записей.</p>';
+    $('goalshow').innerHTML = s.goal.cost > 0 ? "<p>".concat(esc(s.goal.name), " \u00B7 ").concat(fmt(s.goal.cost), " \u20BD</p><div class=\"progress\"><i style=\"width:").concat(Math.min(100, money() / s.goal.cost * 100), "%\"></i></div><p class=\"muted\">").concat(fmt(money()), " \u20BD \u0438\u0437 ").concat(fmt(s.goal.cost), " \u20BD (\u043E\u0446\u0435\u043D\u043A\u0430)</p>") : '<p class="muted">На что хочешь направить сэкономленные деньги?</p>';
+} }
+function openSheet(title, content, locked) {
+    if (locked === void 0) { locked = false; }
+    clearInterval(gameTimer);
+    gameTimer = null;
+    modalLocked = locked;
+    $('sheet').innerHTML = "<div class=\"row\"><h2 style=\"margin:0\">".concat(title, "</h2>").concat(locked ? '' : '<button class="close" onclick="closeSheet()" aria-label="Закрыть">×</button>', "</div>").concat(content);
+    $('overlay').classList.add('open');
+    $('sheet').scrollTop = 0;
+}
+function closeSheet() { if (modalLocked)
+    return; clearInterval(gameTimer); gameTimer = null; $('overlay').classList.remove('open'); render(); }
+$('overlay').addEventListener('click', function (e) { if (e.target === $('overlay'))
+    closeSheet(); });
+document.addEventListener('keydown', function (e) { if (e.key === 'Escape')
+    closeSheet(); if (e.key === 'Enter' && e.target.classList.contains('organ'))
+    e.target.dispatchEvent(new MouseEvent('click')); });
+function setup(edit) {
+    if (edit === void 0) { edit = false; }
+    openSheet(edit ? 'Исходные данные' : 'Начни свою миссию', "<p class=\"muted\">".concat(edit ? 'Изменить параметры расчёта.' : 'Твой путь без сигарет начинается здесь. Данные нужны только для приблизительной статистики.', "</p><form onsubmit=\"storeSetup(event)\"><label class=\"field\">\u0421\u0438\u0433\u0430\u0440\u0435\u0442 \u0432 \u0434\u0435\u043D\u044C<input id=\"cigs\" type=\"number\" min=\"1\" max=\"200\" required value=\"").concat(s.cigs, "\"></label><div class=\"grid\"><label class=\"field\">\u0426\u0435\u043D\u0430 \u043F\u0430\u0447\u043A\u0438, \u20BD<input id=\"pack\" type=\"number\" min=\"0\" max=\"100000\" step=\"0.01\" required value=\"").concat(s.pack, "\"></label><label class=\"field\">\u0421\u0438\u0433\u0430\u0440\u0435\u0442 \u0432 \u043F\u0430\u0447\u043A\u0435<input id=\"packsize\" type=\"number\" min=\"1\" max=\"100\" required value=\"").concat(s.packsize, "\"></label></div><label class=\"field\">\u0421\u0442\u0430\u0436 \u043A\u0443\u0440\u0435\u043D\u0438\u044F, \u043B\u0435\u0442<input id=\"years\" type=\"number\" min=\"0\" max=\"100\" required value=\"").concat(s.years, "\"></label><label class=\"field\">\u0414\u0430\u0442\u0430 \u0438 \u0432\u0440\u0435\u043C\u044F \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\u0439 \u0441\u0438\u0433\u0430\u0440\u0435\u0442\u044B<input id=\"startdate\" type=\"datetime-local\" max=\"").concat(localDate(Date.now()), "\" required value=\"").concat(localDate(edit ? s.start : Date.now()), "\"></label><button class=\"btn\" type=\"submit\">").concat(edit ? 'Сохранить' : 'Начать восстановление', "</button>").concat(edit ? '' : '<button class="btn secondary" type="button" onclick="startNow()">Начать прямо сейчас</button>', "</form><p class=\"note\">\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043D\u0435 \u0434\u0438\u0430\u0433\u043D\u043E\u0441\u0442\u0438\u0440\u0443\u0435\u0442 \u0431\u043E\u043B\u0435\u0437\u043D\u0438 \u0438 \u043D\u0435 \u0437\u0430\u043C\u0435\u043D\u044F\u0435\u0442 \u043B\u0435\u0447\u0435\u043D\u0438\u0435. \u0412\u0438\u0437\u0443\u0430\u043B\u0438\u0437\u0430\u0446\u0438\u044F \u043E\u0440\u0433\u0430\u043D\u043E\u0432 \u0441\u0438\u043C\u0432\u043E\u043B\u0438\u0447\u0435\u0441\u043A\u0430\u044F.</p>"), !edit);
+}
+function startNow() { if (!$('cigs').checkValidity() || !$('pack').checkValidity() || !$('packsize').checkValidity() || !$('years').checkValidity()) {
+    announce('Проверь исходные данные');
+    return;
+} storeSetup({ preventDefault: function () { } }, Date.now()); }
+function storeSetup(e, now) { e.preventDefault(); var start = typeof now === 'number' ? now : new Date($('startdate').value).getTime(); if (!Number.isFinite(start) || start > Date.now()) {
+    announce('Выбери прошедшее время');
+    return;
+} if (!s.started)
+    s.first = start; s.cigs = +$('cigs').value; s.pack = +$('pack').value; s.packsize = +$('packsize').value; s.years = +$('years').value; s.start = start; s.started = true; save(); modalLocked = false; closeSheet(); go('home'); }
+function organ(k) { var a = organData[k]; openSheet(a[0], "<div class=\"card\" style=\"text-align:center\"><div style=\"font-size:64px;color:var(--mint)\">".concat(a[1], "</div><span class=\"eyebrow\">").concat(a[4], "</span></div><h3>\u0427\u0442\u043E \u043C\u043E\u0436\u0435\u0442 \u0438\u0437\u043C\u0435\u043D\u0438\u0442\u044C\u0441\u044F</h3><p>").concat(a[2], "</p><p class=\"note\">").concat(a[3], "</p>").concat(a[5].map(function (i) { var m = milestones[i]; return "<div class=\"item\"><div class=\"ico\">".concat(elapsed() >= m.t ? '✓' : '◷', "</div><div><b>").concat(m.l, "</b><p>").concat(m.d, "</p></div></div>"); }).join(''), "<button class=\"btn\" onclick=\"checkin()\">\u041E\u0442\u043C\u0435\u0442\u0438\u0442\u044C \u0441\u0430\u043C\u043E\u0447\u0443\u0432\u0441\u0442\u0432\u0438\u0435</button><button class=\"btn secondary\" onclick=\"sources()\">\u041D\u0430\u0443\u0447\u043D\u044B\u0435 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0438</button>")); }
+function finishDaily() { if (s.daily.includes(dateKey()))
+    return; s.daily.push(dateKey()); s.xp += 30; save(); render(); announce('+30 XP · новая привычка'); }
+function checkin() { openSheet('Как ты сегодня?', "<form onsubmit=\"storeJournal(event)\">".concat([['sleep', 'Качество сна'], ['energy', 'Энергия'], ['mood', 'Настроение'], ['crave', 'Сила тяги']].map(function (_a) {
+    var _b = __read(_a, 2), k = _b[0], v = _b[1];
+    return "<label class=\"field\">".concat(v, " \u00B7 <b id=\"").concat(k, "Val\">3</b>/5<input id=\"").concat(k, "Input\" type=\"range\" min=\"1\" max=\"5\" value=\"3\" oninput=\"$('").concat(k, "Val').textContent=this.value\"></label>");
+}).join(''), "<label class=\"field\">\u0417\u0430\u043C\u0435\u0442\u043A\u0430<textarea id=\"journalNote\" rows=\"3\" maxlength=\"600\" placeholder=\"\u0427\u0442\u043E \u043F\u043E\u043C\u043E\u0433\u043B\u043E \u0441\u0435\u0433\u043E\u0434\u043D\u044F?\"></textarea></label><button class=\"btn\">\u0421\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u0437\u0430\u043F\u0438\u0441\u044C</button></form>")); }
+function storeJournal(e) { e.preventDefault(); s.journal.push({ t: Date.now(), sleep: +$('sleepInput').value, energy: +$('energyInput').value, mood: +$('moodInput').value, crave: +$('craveInput').value, note: $('journalNote').value.trim() }); if (s.journal.length > 365)
+    s.journal.shift(); save(); closeSheet(); announce('Запись сохранена'); }
+function editGoal() { openSheet('Моя цель', "<form onsubmit=\"storeGoal(event)\"><label class=\"field\">\u0427\u0442\u043E \u0445\u043E\u0447\u0435\u0448\u044C \u043A\u0443\u043F\u0438\u0442\u044C?<input id=\"goalname\" maxlength=\"80\" value=\"".concat(esc(s.goal.name), "\" placeholder=\"\u041D\u0430\u043F\u0440\u0438\u043C\u0435\u0440, \u043F\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u0435\"></label><label class=\"field\">\u0421\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C, \u20BD<input id=\"goalcost\" type=\"number\" min=\"0\" max=\"1000000000\" required value=\"").concat(s.goal.cost, "\"></label><button class=\"btn\">\u0421\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C</button></form>")); }
+function storeGoal(e) { e.preventDefault(); s.goal = { name: $('goalname').value.trim() || 'Моя цель', cost: +$('goalcost').value }; save(); closeSheet(); }
+function slip() { openSheet('Продолжим путь', "<p>\u041E\u0434\u043D\u0430 \u0441\u0438\u0433\u0430\u0440\u0435\u0442\u0430 \u043D\u0435 \u043E\u0442\u043C\u0435\u043D\u044F\u0435\u0442 \u0442\u0432\u043E\u0438\u0445 \u0443\u0441\u0438\u043B\u0438\u0439. \u0421\u043E\u0445\u0440\u0430\u043D\u0438\u043C \u0438\u0433\u0440\u043E\u0432\u043E\u0439 \u043E\u043F\u044B\u0442, \u0434\u043D\u0435\u0432\u043D\u0438\u043A \u0438 \u0434\u043E\u0441\u0442\u0438\u0436\u0435\u043D\u0438\u044F.</p><form onsubmit=\"storeSlip(event)\"><label class=\"field\">\u0427\u0442\u043E \u0441\u043F\u0440\u043E\u0432\u043E\u0446\u0438\u0440\u043E\u0432\u0430\u043B\u043E?<select id=\"trigger\"><option>\u0421\u0442\u0440\u0435\u0441\u0441</option><option>\u041A\u043E\u0444\u0435 / \u0435\u0434\u0430</option><option>\u041A\u043E\u043C\u043F\u0430\u043D\u0438\u044F</option><option>\u041F\u0440\u0438\u0432\u044B\u0447\u043A\u0430</option><option>\u0414\u0440\u0443\u0433\u043E\u0435</option></select></label><label class=\"field\">\u0421\u043A\u043E\u043B\u044C\u043A\u043E \u0432\u044B\u043A\u0443\u0440\u0435\u043D\u043E?<input id=\"slipcount\" type=\"number\" min=\"1\" max=\"100\" value=\"1\" required></label><button class=\"btn\">\u041D\u0430\u0447\u0430\u0442\u044C \u043D\u043E\u0432\u0443\u044E \u0441\u0435\u0440\u0438\u044E</button></form><button class=\"btn secondary\" onclick=\"closeSheet()\">\u041E\u0442\u043C\u0435\u043D\u0430</button><p class=\"note\">\u041B\u0435\u043A\u0430\u0440\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F \u043D\u0438\u043A\u043E\u0442\u0438\u043D\u043E\u0437\u0430\u043C\u0435\u0441\u0442\u0438\u0442\u0435\u043B\u044C\u043D\u0430\u044F \u0442\u0435\u0440\u0430\u043F\u0438\u044F \u043D\u0435 \u0441\u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044F \u0441\u0440\u044B\u0432\u043E\u043C.</p>"); }
+function storeSlip(e) { e.preventDefault(); var n = +$('slipcount').value; s.previousAvoided = Math.max(0, avoided() - n); s.previousMoney = Math.max(0, money() - n * s.pack / s.packsize); s.slips.push({ t: Date.now(), n: n, reason: $('trigger').value }); s.start = Date.now(); save(); closeSheet(); go('home'); announce('Новая серия. Твои достижения с тобой.'); }
+function openSOS() { s.sos++; save(); openSheet('Переживём эту тягу', "<p>\u0421\u0438\u043B\u044C\u043D\u043E\u0435 \u0436\u0435\u043B\u0430\u043D\u0438\u0435 \u0437\u0430\u043A\u0443\u0440\u0438\u0442\u044C \u0447\u0430\u0441\u0442\u043E \u043F\u0440\u043E\u0445\u043E\u0434\u0438\u0442 \u0437\u0430 \u043D\u0435\u0441\u043A\u043E\u043B\u044C\u043A\u043E \u043C\u0438\u043D\u0443\u0442. \u041E\u0442\u043B\u043E\u0436\u0438 \u0440\u0435\u0448\u0435\u043D\u0438\u0435, \u0432\u044B\u043F\u0435\u0439 \u0432\u043E\u0434\u044B, \u0441\u043C\u0435\u043D\u0438 \u043E\u0431\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0443 \u0438\u043B\u0438 \u043F\u043E\u043F\u0440\u043E\u0431\u0443\u0439 \u043E\u0434\u043D\u0443 \u0438\u0437 \u043C\u0438\u0441\u0441\u0438\u0439.</p><button class=\"btn\" onclick=\"startGame('smoke')\">\u0420\u0430\u0441\u0441\u0435\u044F\u0442\u044C \u0434\u044B\u043C \u00B7 12 \u043A\u0430\u0441\u0430\u043D\u0438\u0439</button><button class=\"btn secondary\" onclick=\"startGame('breath')\">\u0421\u043F\u043E\u043A\u043E\u0439\u043D\u044B\u0439 \u0440\u0438\u0442\u043C \u00B7 60 \u0441\u0435\u043A\u0443\u043D\u0434</button><button class=\"btn secondary\" onclick=\"startGame('memory')\">\u041F\u0435\u0440\u0435\u043A\u043B\u044E\u0447\u0438\u0442\u044C\u0441\u044F \u00B7 \u043D\u0430\u0439\u0442\u0438 \u043F\u0430\u0440\u044B</button><p class=\"note\">\u0415\u0441\u043B\u0438 \u0442\u044F\u0433\u0430 \u0440\u0435\u0433\u0443\u043B\u044F\u0440\u043D\u043E \u043C\u0435\u0448\u0430\u0435\u0442, \u0432\u0440\u0430\u0447 \u0438\u043B\u0438 \u0441\u043F\u0435\u0446\u0438\u0430\u043B\u0438\u0441\u0442 \u043F\u043E \u043E\u0442\u043A\u0430\u0437\u0443 \u043E\u0442 \u0442\u0430\u0431\u0430\u043A\u0430 \u043C\u043E\u0436\u0435\u0442 \u043F\u043E\u043C\u043E\u0447\u044C \u043F\u043E\u0434\u043E\u0431\u0440\u0430\u0442\u044C \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u043A\u0443, \u0432\u043A\u043B\u044E\u0447\u0430\u044F \u043D\u0438\u043A\u043E\u0442\u0438\u043D\u043E\u0437\u0430\u043C\u0435\u0441\u0442\u0438\u0442\u0435\u043B\u044C\u043D\u0443\u044E \u0442\u0435\u0440\u0430\u043F\u0438\u044E.</p><button class=\"btn secondary\" onclick=\"closeSheet()\">\u0412\u0435\u0440\u043D\u0443\u0442\u044C\u0441\u044F</button>"); }
+var gameDone = false;
+function winGame() { if (gameDone)
+    return; gameDone = true; clearInterval(gameTimer); gameTimer = null; s.games++; s.xp += 20; save(); openSheet('Миссия выполнена', "<div class=\"card\" style=\"text-align:center\"><div style=\"font-size:64px;color:var(--mint)\">\u2726</div><div class=\"time\">+20 XP</div><p>\u0422\u044B \u0432\u044B\u0431\u0440\u0430\u043B \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u0432\u043C\u0435\u0441\u0442\u043E \u043F\u0440\u0438\u0432\u044B\u0447\u043A\u0438.</p></div><button class=\"btn\" onclick=\"closeSheet()\">\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C \u043F\u0443\u0442\u044C</button><button class=\"btn secondary\" onclick=\"openSOS()\">\u0422\u044F\u0433\u0430 \u0435\u0449\u0451 \u0435\u0441\u0442\u044C</button>"); }
+function startGame(kind) {
+    var _a;
+    gameDone = false;
+    if (kind === 'smoke') {
+        openSheet('Рассеять дым', "<p class=\"muted\">\u041A\u0430\u0441\u0430\u0439\u0441\u044F \u043E\u0431\u043B\u0430\u043A\u043E\u0432. \u042D\u0442\u043E \u0438\u0433\u0440\u043E\u0432\u0430\u044F \u043C\u0435\u0442\u0430\u0444\u043E\u0440\u0430, \u043D\u0435 \u043E\u0447\u0438\u0441\u0442\u043A\u0430 \u043B\u0451\u0433\u043A\u0438\u0445.</p><div class=\"row\"><b id=\"hitCount\">0 / 12</b><span class=\"tag\">+20 XP</span></div><div class=\"gameboard\" id=\"gameboard\"></div>");
+        var hits_1 = 0;
+        var spawn_1 = function () { var board = $('gameboard'); if (!board)
+            return; board.innerHTML = ''; for (var i = 0; i < 3; i++) {
+            var b = document.createElement('button');
+            b.className = 'bubble';
+            b.textContent = '◌';
+            b.setAttribute('aria-label', 'Рассеять облако');
+            b.style.left = (5 + i * 30 + Math.random() * 5) + '%';
+            b.style.top = (10 + Math.random() * 55) + '%';
+            b.onclick = function () { hits_1++; $('hitCount').textContent = hits_1 + ' / 12'; if (hits_1 >= 12)
+                winGame();
+            else
+                spawn_1(); };
+            board.appendChild(b);
+        } };
+        spawn_1();
+    }
+    else if (kind === 'breath') {
+        openSheet('Спокойный ритм', "<p class=\"muted\">\u0414\u044B\u0448\u0438 \u0435\u0441\u0442\u0435\u0441\u0442\u0432\u0435\u043D\u043D\u043E \u0438 \u043A\u043E\u043C\u0444\u043E\u0440\u0442\u043D\u043E. \u041D\u0435 \u043D\u0443\u0436\u043D\u043E \u0437\u0430\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0442\u044C \u0434\u044B\u0445\u0430\u043D\u0438\u0435. \u0415\u0441\u043B\u0438 \u0437\u0430\u043A\u0440\u0443\u0436\u0438\u043B\u0430\u0441\u044C \u0433\u043E\u043B\u043E\u0432\u0430 \u2014 \u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0441\u044C.</p><div class=\"row\"><b id=\"breathTime\">60 \u0441\u0435\u043A</b><span class=\"tag\">+20 XP</span></div><div class=\"gameboard\"><div class=\"breath\" id=\"breathCircle\">\u0413\u043E\u0442\u043E\u0432?</div></div><button class=\"btn\" id=\"breathStart\">\u041D\u0430\u0447\u0430\u0442\u044C</button>");
+        $('breathStart').onclick = function () { $('breathStart').disabled = true; $('breathStart').textContent = 'В комфортном темпе…'; var t = Date.now(); var last = -1; var update = function () { if (!$('breathCircle'))
+            return; var sec = Math.floor((Date.now() - t) / 1000); if (sec >= 60) {
+            winGame();
+            return;
+        } $('breathTime').textContent = (60 - sec) + ' сек'; var phase = sec % 10 < 4 ? 0 : 1; if (phase !== last) {
+            last = phase;
+            var c = $('breathCircle');
+            c.textContent = phase === 0 ? 'Вдох' : 'Выдох';
+            c.className = 'breath ' + (phase === 0 ? 'in' : 'out');
+        } }; update(); gameTimer = setInterval(update, 250); };
+    }
+    else {
+        openSheet('Нейросвязи', "<p class=\"muted\">\u041D\u0430\u0439\u0434\u0438 \u0448\u0435\u0441\u0442\u044C \u043E\u0434\u0438\u043D\u0430\u043A\u043E\u0432\u044B\u0445 \u043F\u0430\u0440.</p><div class=\"row\"><b id=\"pairCount\">0 / 6</b><span class=\"tag\">+20 XP</span></div><div class=\"tiles\" id=\"tiles\"></div>");
+        var values = ['✦', '☾', '♥', '◉', '≈', '◆'];
+        var cards = __spreadArray(__spreadArray([], __read(values), false), __read(values), false);
+        for (var i = cards.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            _a = __read([cards[j], cards[i]], 2), cards[i] = _a[0], cards[j] = _a[1];
+        }
+        var first_1 = null, pairs_1 = 0, busy_1 = false;
+        var board_1 = $('tiles');
+        cards.forEach(function (v) { var b = document.createElement('button'); b.className = 'tile'; b.textContent = '?'; b.setAttribute('aria-label', 'Открыть карточку'); b.onclick = function () { if (busy_1 || b.disabled || (first_1 === null || first_1 === void 0 ? void 0 : first_1.b) === b)
+            return; b.textContent = v; if (!first_1) {
+            first_1 = { b: b, v: v };
+            return;
+        } if (first_1.v === v) {
+            first_1.b.disabled = b.disabled = true;
+            first_1.b.classList.add('done');
+            b.classList.add('done');
+            first_1 = null;
+            pairs_1++;
+            $('pairCount').textContent = pairs_1 + ' / 6';
+            if (pairs_1 === 6)
+                winGame();
+        }
+        else {
+            busy_1 = true;
+            var a_1 = first_1.b;
+            first_1 = null;
+            setTimeout(function () { a_1.textContent = '?'; b.textContent = '?'; busy_1 = false; }, 700);
+        } }; board_1.appendChild(b); });
+    }
+}
+function sources() { openSheet('О здоровье', "<p>\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u044B\u0435 \u043E\u0440\u0438\u0435\u043D\u0442\u0438\u0440\u044B \u043E\u0441\u043D\u043E\u0432\u0430\u043D\u044B \u043D\u0430 \u0440\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0430\u0446\u0438\u044F\u0445 \u0412\u041E\u0417, CDC \u0438 NHS. \u041E\u043D\u0438 \u043E\u043F\u0438\u0441\u044B\u0432\u0430\u044E\u0442 \u0442\u0438\u043F\u0438\u0447\u043D\u044B\u0435 \u0438\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u044F \u0443 \u0433\u0440\u0443\u043F\u043F \u043B\u044E\u0434\u0435\u0439, \u0430 \u043D\u0435 \u0434\u0438\u0430\u0433\u043D\u043E\u0441\u0442\u0438\u043A\u0443 \u043A\u043E\u043D\u043A\u0440\u0435\u0442\u043D\u043E\u0433\u043E \u0447\u0435\u043B\u043E\u0432\u0435\u043A\u0430. \u0421\u0440\u043E\u043A\u0438 \u0438 \u0441\u0442\u0435\u043F\u0435\u043D\u044C \u0438\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u0439 \u0440\u0430\u0437\u043B\u0438\u0447\u0430\u044E\u0442\u0441\u044F; \u0447\u0430\u0441\u0442\u044C \u043F\u043E\u0432\u0440\u0435\u0436\u0434\u0435\u043D\u0438\u0439 \u043C\u043E\u0436\u0435\u0442 \u0441\u043E\u0445\u0440\u0430\u043D\u044F\u0442\u044C\u0441\u044F.</p><p>\u0418\u0433\u0440\u0430 \u043D\u0435 \u0438\u0437\u043C\u0435\u0440\u044F\u0435\u0442 \u043E\u0440\u0433\u0430\u043D\u044B, \u0434\u0430\u0432\u043B\u0435\u043D\u0438\u0435, \u0441\u043E\u043D, \u043A\u0438\u0441\u043B\u043E\u0440\u043E\u0434 \u0438\u043B\u0438 \u0440\u0438\u0441\u043A \u0437\u0430\u0431\u043E\u043B\u0435\u0432\u0430\u043D\u0438\u044F. XP \u0438 \u0446\u0432\u0435\u0442\u0430 \u0442\u0435\u043B\u0430 \u2014 \u0445\u0443\u0434\u043E\u0436\u0435\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F \u043C\u0435\u0445\u0430\u043D\u0438\u043A\u0430. \u0421\u0442\u0430\u0442\u0438\u0441\u0442\u0438\u043A\u0430 \u0441\u0438\u0433\u0430\u0440\u0435\u0442 \u0438 \u0434\u0435\u043D\u0435\u0433 \u2014 \u043E\u0446\u0435\u043D\u043A\u0430 \u043E\u0442\u043D\u043E\u0441\u0438\u0442\u0435\u043B\u044C\u043D\u043E \u043F\u0440\u0435\u0436\u043D\u0435\u0433\u043E \u0440\u0435\u0436\u0438\u043C\u0430.</p><h3>\u0418\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0438</h3><p class=\"source\">\u0412\u041E\u0417 \u00B7 Health benefits of smoking cessation<br>who.int/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation</p><p class=\"source\">CDC \u00B7 Benefits of quitting smoking<br>cdc.gov/tobacco/about/benefits-of-quitting.html</p><p class=\"source\">NHS \u00B7 What could happen when you quit smoking<br>nhs.uk/better-health/quit-smoking/ready-to-quit-smoking/what-could-happen-when-you-quit-smoking/</p><p class=\"source\">NCI \u00B7 Nicotine withdrawal and triggers<br>cancer.gov/about-cancer/causes-prevention/risk/tobacco/withdrawal-fact-sheet</p><p class=\"note\">\u041F\u0440\u0438 \u0432\u044B\u0440\u0430\u0436\u0435\u043D\u043D\u044B\u0445 \u0441\u0438\u043C\u043F\u0442\u043E\u043C\u0430\u0445 \u043E\u0431\u0440\u0430\u0449\u0430\u0439\u0441\u044F \u043A \u0432\u0440\u0430\u0447\u0443. \u041F\u0440\u0438 \u0432\u043D\u0435\u0437\u0430\u043F\u043D\u043E\u0439 \u0431\u043E\u043B\u0438 \u0432 \u0433\u0440\u0443\u0434\u0438, \u0441\u0438\u043B\u044C\u043D\u043E\u0439 \u043E\u0434\u044B\u0448\u043A\u0435 \u0438\u043B\u0438 \u0434\u0440\u0443\u0433\u0438\u0445 \u043E\u0441\u0442\u0440\u044B\u0445 \u0441\u0438\u043C\u043F\u0442\u043E\u043C\u0430\u0445 \u043E\u0431\u0440\u0430\u0449\u0430\u0439\u0441\u044F \u0437\u0430 \u044D\u043A\u0441\u0442\u0440\u0435\u043D\u043D\u043E\u0439 \u043F\u043E\u043C\u043E\u0449\u044C\u044E.</p>"); }
+function backup() { openSheet('Резервная копия', "<p class=\"muted\">\u0421\u043A\u043E\u043F\u0438\u0440\u0443\u0439 \u044D\u0442\u043E\u0442 \u0442\u0435\u043A\u0441\u0442 \u0432 \u0431\u0435\u0437\u043E\u043F\u0430\u0441\u043D\u043E\u0435 \u043C\u0435\u0441\u0442\u043E. \u041E\u043D \u0441\u043E\u0434\u0435\u0440\u0436\u0438\u0442 \u043B\u0438\u0447\u043D\u044B\u0435 \u043E\u0442\u043C\u0435\u0442\u043A\u0438. \u0414\u043B\u044F \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F \u0432\u0441\u0442\u0430\u0432\u044C \u0440\u0430\u043D\u0435\u0435 \u0441\u043E\u0445\u0440\u0430\u043D\u0451\u043D\u043D\u0443\u044E \u043A\u043E\u043F\u0438\u044E.</p><label class=\"field\">\u0422\u0435\u043A\u0441\u0442 \u043A\u043E\u043F\u0438\u0438<textarea id=\"backupText\" rows=\"6\">".concat(esc(JSON.stringify(s)), "</textarea></label><button class=\"btn secondary\" onclick=\"$('backupText').focus();$('backupText').select();announce('\u0422\u0435\u043A\u0441\u0442 \u0432\u044B\u0434\u0435\u043B\u0435\u043D \u2014 \u0441\u043A\u043E\u043F\u0438\u0440\u0443\u0439 \u0435\u0433\u043E')\">\u0412\u044B\u0434\u0435\u043B\u0438\u0442\u044C \u0442\u0435\u043A\u0441\u0442</button><button class=\"btn\" onclick=\"restoreBackup()\">\u0412\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u0438\u0437 \u0442\u0435\u043A\u0441\u0442\u0430</button>")); }
+function restoreBackup() { try {
+    var v_1 = JSON.parse($('backupText').value);
+    if (!v_1.started || !Number.isFinite(v_1.start) || v_1.start > Date.now() || v_1.start < 0 || !Number.isFinite(v_1.cigs) || v_1.cigs < 1 || v_1.cigs > 200 || !Number.isFinite(v_1.pack) || v_1.pack < 0 || !Number.isFinite(v_1.packsize) || v_1.packsize < 1 || !Number.isFinite(v_1.xp) || v_1.xp < 0 || !Array.isArray(v_1.journal) || !Array.isArray(v_1.unlocked) || !Array.isArray(v_1.daily) || !Array.isArray(v_1.slips) || !v_1.goal)
+        throw 0;
+    openSheet('Заменить данные?', "<p>\u0422\u0435\u043A\u0443\u0449\u0438\u0439 \u043F\u0440\u043E\u0433\u0440\u0435\u0441\u0441 \u0431\u0443\u0434\u0435\u0442 \u0437\u0430\u043C\u0435\u043D\u0451\u043D \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u043E\u0439 \u043A\u043E\u043F\u0438\u0435\u0439.</p><button class=\"btn\" id=\"restoreConfirm\">\u0414\u0430, \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C</button><button class=\"btn secondary\" onclick=\"closeSheet()\">\u041E\u0442\u043C\u0435\u043D\u0430</button>");
+    $('restoreConfirm').onclick = function () { s = __assign(__assign({}, fresh()), v_1); save(); closeSheet(); go('home'); announce('Копия восстановлена'); };
+}
+catch (e) {
+    announce('Копия повреждена или имеет неверный формат');
+} }
+setInterval(tick, 1000);
+if (!s.started)
+    setup();
+else
+    render();
+if (!storageOK) {
+    var notice = document.createElement('div');
+    notice.textContent = 'В этом просмотрщике сохранение недоступно. Для сохранения прогресса откройте игру в полноценном браузере.';
+    notice.style.cssText = 'position:relative;z-index:3;padding:10px 16px;background:#563b23;color:#fff4db;font-size:12px;';
+    document.body.insertBefore(notice, document.body.firstChild);
+}
+
+</script></body></html>
